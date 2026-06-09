@@ -1,0 +1,10 @@
+.app {
+  background: white;
+  color: black;
+  min-height: 100vh;
+}
+
+.app.dark {
+  background: black;
+  color: white;
+}
