@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.app {
+    min-height: 100vh;
+    padding: 40px;
+    transition: 0.3s;
+    font-family: Arial, sans-serif;
+}
+
+.light {
+    background: #f5f5f5;
+    color: black;
+}
+
+.dark {
+    background: #222;
+    color: white;
+}
+
+.buttons {
+    margin: 30px 0;
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.info {
+    margin-top: 30px;
+}
+
+.info p {
+    margin-top: 10px;
+    font-size: 18px;
+}
